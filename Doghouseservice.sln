@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34316.72
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Doghouseservice", "Doghouseservice\Doghouseservice.csproj", "{9D9AF293-C736-44E4-8216-A6D632ABBE43}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Doghouseservice.Tests", "Doghouseservice.Tests\Doghouseservice.Tests.csproj", "{1A7D18F9-B632-479C-AA68-0E1911974B98}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9D9AF293-C736-44E4-8216-A6D632ABBE43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D9AF293-C736-44E4-8216-A6D632ABBE43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D9AF293-C736-44E4-8216-A6D632ABBE43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D9AF293-C736-44E4-8216-A6D632ABBE43}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A7D18F9-B632-479C-AA68-0E1911974B98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A7D18F9-B632-479C-AA68-0E1911974B98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A7D18F9-B632-479C-AA68-0E1911974B98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A7D18F9-B632-479C-AA68-0E1911974B98}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E9038688-0DF8-4C97-B3DF-F035AD30794E}
+	EndGlobalSection
+EndGlobal
